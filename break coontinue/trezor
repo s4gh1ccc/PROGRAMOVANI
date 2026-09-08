@@ -1,0 +1,25 @@
+class Programclass Program
+{
+    static void Main()
+    {
+        const int Kod = 1234567890;
+
+        for (int i = 0; i < 5; i++)
+        {
+            Console.WriteLine();
+            Console.WriteLine("Zadejte kód:");
+            int kod = int.Parse(Console.ReadLine());
+
+            if (kod == Kod)
+            {
+                Console.WriteLine();
+                Console.WriteLine("Správný kód");
+                break;
+            }
+
+            Console.WriteLine("Špatný kód");
+            
+            
+        }
+    }
+}
