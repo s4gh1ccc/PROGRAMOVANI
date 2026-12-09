@@ -1,3 +1,45 @@
+# Programování
+
+Školní repozitář Ondřeje Saghera. Najdeš tu výukové ukázky, řešené úlohy a vlastní projekty.
+
+| Kam jít | Co tam najdeš |
+| --- | --- |
+| **[Programování 1](./Prog1)** | C, C++, C#, objektové programování a WPF |
+| **[Programování 2](./Prog2)** | HTML, CSS a JavaScript |
+| **[Web o horách](./Prog2/projekt)** | Vlastní projekt z Programování 2 |
+
+## Programování 1
+
+| Téma | Materiály |
+| --- | --- |
+| C a C++ | [Ukázky ze základů](./Prog1/0.%20ukazky_kodu_it1) · [Knihovny v C](./Prog1/2.%20knihovny_C) · [Funkce a rekurze](./Prog1/4.%20funkce) |
+| C# | [Úvod do C#](./Prog1/5.%20C%23_uvod) · [Pole a seznamy](./Prog1/6.%20C%23_pole) |
+| Objektové programování | [Základy OOP](./Prog1/7.%20C%23_oop_uvod) · [Pokročilé OOP](./Prog1/9.%20C%23_pokrocile_OOP) |
+| Desktopové aplikace | [WPF](./Prog1/10.%20WPF) |
+
+[Moje kódy](./Prog1/moje%20kody) · [Další cvičení a studijní materiály](./Prog1/Studijni-materialy)
+
+## Programování 2
+
+| Téma | Materiály |
+| --- | --- |
+| HTML | [Ukázky, opakování a test](./Prog2/Studijni-materialy/HTML) |
+| CSS | [Styly a zadání](./Prog2/Studijni-materialy/CSS) · [Procvičování CSS](./Prog2/Studijni-materialy/CSS/Procvicovani%20CSS) |
+| JavaScript | [První skripty a BMI kalkulačka](./Prog2/Studijni-materialy/JavaScript) |
+
+### Web o horách
+
+Vlastní školní web se stránkami o horách, výstupech a vybavení. Součástí je kalkulačka a galerie obrázků. Pokud si stáhneš složku `projekt`, web spustíš otevřením souboru `index.html` v prohlížeči.
+
+[Soubory projektu](./Prog2/projekt) · [Zdrojový kód úvodní stránky](./Prog2/projekt/index.html)
+
+---
+
+<details>
+<summary>Původní školní návod ke Gitu</summary>
+
+Návod pochází z učitelského repozitáře. Uvádí původní názvy repozitářů a příklady odkazů.
+
 # README
 Tento README slouží jako ukázka (a návod) k využití gitu.
 
@@ -101,3 +143,5 @@ Tímto nastavení můžeš stahovat změny z učitelského repozitáře do svéh
    - pomocí šipky nahoru (*push*) nahraj změny do repozitáře na cloudu
 
 ---
+
+</details>
