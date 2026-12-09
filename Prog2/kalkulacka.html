@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Eight Thousanders | Kalkulačka</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <script src="heslo.js"></script>
+</head>
+<body style="display: none;" onload="prihlaseni()">
+    <header>
+        <h1>EIGHT THOUSANDERS</h1>
+        <p>Kalkulačka převýšení</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Úvod</a>
+        <a href="hory.html">Hory</a>
+        <a href="vybaveni.html">Vybavení</a>
+        <a href="vystupy.html">Výstupy</a>
+        <a href="kalkulacka.html" class="active">Kalkulačka</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Kalkulačka převýšení</h2>
+
+            <p>Vypočítejte, kolik metrů vám zbývá do hranice 8 000 metrů.</p>
+
+            <form>
+                <p>Aktuální nadmořská výška (m):</p>
+
+                <input type="number" id="aktualniVyska" min="0" max="8000" value="0">
+
+                <br><br>
+
+                <button type="button" onclick="vypocetPrevyseni()">Vypočítat</button>
+            </form>
+
+            <div id="vysledek">
+                Výsledek se zobrazí zde.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Eight Thousanders | 2026</p>
+
+        <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" target="_blank" style="font-size: 10px; padding: 3px 6px; background-color: #102438; color: white; text-decoration: none; border-radius: 6px;">Podpoř mě</a>
+    </footer>
+</body>
+</html>
