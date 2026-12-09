@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eight Thousanders | Hory</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
@@ -13,9 +14,9 @@
         <p>Čtrnáct nejvyšších hor světa</p>
     </header>
 
-    <nav>
+    <nav aria-label="Hlavní navigace">
         <a href="index.html">Úvod</a>
-        <a href="hory.html" class="active">Hory</a>
+        <a href="hory.html" class="active" aria-current="page">Hory</a>
         <a href="vybaveni.html">Vybavení</a>
         <a href="vystupy.html">Výstupy</a>
         <a href="kalkulacka.html">Kalkulačka</a>
@@ -27,86 +28,114 @@
 
             <div class="galerie">
                 <div class="hora">
-                    <img src="obrazky/Everest.jpg" alt="Mount Everest" onclick="zobrazHoru(1)">
-                    <h3 onclick="zobrazHoru(1)">Mount Everest</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(1)" aria-controls="hora1">
+                        <img src="Obrazky/Everest.jpg" alt="Mount Everest" loading="lazy">
+                        <span>Mount Everest</span>
+                    </button>
                     <div id="hora1"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/k2.jpg" alt="K2" onclick="zobrazHoru(2)">
-                    <h3 onclick="zobrazHoru(2)">K2</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(2)" aria-controls="hora2">
+                        <img src="Obrazky/k2.jpg" alt="K2" loading="lazy">
+                        <span>K2</span>
+                    </button>
                     <div id="hora2"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/kangchenjunga.jpeg" alt="Kangchenjunga" onclick="zobrazHoru(3)">
-                    <h3 onclick="zobrazHoru(3)">Kangchenjunga</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(3)" aria-controls="hora3">
+                        <img src="Obrazky/kangchenjunga.jpeg" alt="Kangchenjunga" loading="lazy">
+                        <span>Kangchenjunga</span>
+                    </button>
                     <div id="hora3"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Lhotse.jpg" alt="Lhotse" onclick="zobrazHoru(4)">
-                    <h3 onclick="zobrazHoru(4)">Lhotse</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(4)" aria-controls="hora4">
+                        <img src="Obrazky/Lhotse.jpg" alt="Lhotse" loading="lazy">
+                        <span>Lhotse</span>
+                    </button>
                     <div id="hora4"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/makalu.jpg" alt="Makalu" onclick="zobrazHoru(5)">
-                    <h3 onclick="zobrazHoru(5)">Makalu</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(5)" aria-controls="hora5">
+                        <img src="Obrazky/makalu.jpg" alt="Makalu" loading="lazy">
+                        <span>Makalu</span>
+                    </button>
                     <div id="hora5"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Cho Oyu.jpg" alt="Cho Oyu" onclick="zobrazHoru(6)">
-                    <h3 onclick="zobrazHoru(6)">Cho Oyu</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(6)" aria-controls="hora6">
+                        <img src="Obrazky/Cho Oyu.jpg" alt="Cho Oyu" loading="lazy">
+                        <span>Cho Oyu</span>
+                    </button>
                     <div id="hora6"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/dhaulagiri.jpeg" alt="Dhaulagiri I" onclick="zobrazHoru(7)">
-                    <h3 onclick="zobrazHoru(7)">Dhaulagiri I</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(7)" aria-controls="hora7">
+                        <img src="Obrazky/dhaulagiri.jpeg" alt="Dhaulagiri I" loading="lazy">
+                        <span>Dhaulagiri I</span>
+                    </button>
                     <div id="hora7"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Manaslu.webp" alt="Manaslu" onclick="zobrazHoru(8)">
-                    <h3 onclick="zobrazHoru(8)">Manaslu</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(8)" aria-controls="hora8">
+                        <img src="Obrazky/Manaslu.webp" alt="Manaslu" loading="lazy">
+                        <span>Manaslu</span>
+                    </button>
                     <div id="hora8"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Nanga Parbat.jpg" alt="Nanga Parbat" onclick="zobrazHoru(9)">
-                    <h3 onclick="zobrazHoru(9)">Nanga Parbat</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(9)" aria-controls="hora9">
+                        <img src="Obrazky/Nanga Parbat.jpg" alt="Nanga Parbat" loading="lazy">
+                        <span>Nanga Parbat</span>
+                    </button>
                     <div id="hora9"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/annapurna I.jpg" alt="Annapurna I" onclick="zobrazHoru(10)">
-                    <h3 onclick="zobrazHoru(10)">Annapurna I</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(10)" aria-controls="hora10">
+                        <img src="Obrazky/annapurna I.jpg" alt="Annapurna I" loading="lazy">
+                        <span>Annapurna I</span>
+                    </button>
                     <div id="hora10"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Gasherbrum I.jpg" alt="Gasherbrum I" onclick="zobrazHoru(11)">
-                    <h3 onclick="zobrazHoru(11)">Gasherbrum I</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(11)" aria-controls="hora11">
+                        <img src="Obrazky/Gasherbrum I.jpg" alt="Gasherbrum I" loading="lazy">
+                        <span>Gasherbrum I</span>
+                    </button>
                     <div id="hora11"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Broad Peak.jpg" alt="Broad Peak" onclick="zobrazHoru(12)">
-                    <h3 onclick="zobrazHoru(12)">Broad Peak</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(12)" aria-controls="hora12">
+                        <img src="Obrazky/Broad Peak.jpg" alt="Broad Peak" loading="lazy">
+                        <span>Broad Peak</span>
+                    </button>
                     <div id="hora12"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Gasherbrum II.jpg" alt="Gasherbrum II" onclick="zobrazHoru(13)">
-                    <h3 onclick="zobrazHoru(13)">Gasherbrum II</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(13)" aria-controls="hora13">
+                        <img src="Obrazky/Gasherbrum II.jpg" alt="Gasherbrum II" loading="lazy">
+                        <span>Gasherbrum II</span>
+                    </button>
                     <div id="hora13"></div>
                 </div>
 
                 <div class="hora">
-                    <img src="obrazky/Shishapangma.jpeg" alt="Shishapangma" onclick="zobrazHoru(14)">
-                    <h3 onclick="zobrazHoru(14)">Shishapangma</h3>
+                    <button class="hora-tlacitko" type="button" onclick="zobrazHoru(14)" aria-controls="hora14">
+                        <img src="Obrazky/Shishapangma.jpeg" alt="Shishapangma" loading="lazy">
+                        <span>Shishapangma</span>
+                    </button>
                     <div id="hora14"></div>
                 </div>
             </div>

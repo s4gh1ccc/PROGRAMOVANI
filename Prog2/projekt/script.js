@@ -139,15 +139,16 @@ function skryjHoru(cislo)
 
 function vypocetPrevyseni()
 {
-    let vyska = Number(document.getElementById("aktualniVyska").value);
+    let zadanaVyska = document.getElementById("aktualniVyska").value;
+    let vyska = Number(zadanaVyska);
 
-    if (vyska < 0 || vyska > 8000)
+    if (zadanaVyska == "" || vyska < 0 || vyska > 8000)
     {
-        alert("Zadejte výšku od 0 do 8000 m.");
+        document.getElementById("vysledek").textContent = "Zadejte výšku od 0 do 8 000 m.";
     }
     else
     {
-        let prevyseni = 8000 - vyska;
+        let prevyseni = Math.round((8000 - vyska) * 100) / 100;
 
         document.getElementById("vysledek").textContent = "Zbývá vám " + prevyseni + " m.";
     }

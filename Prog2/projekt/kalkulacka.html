@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eight Thousanders | Kalkulačka</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
@@ -13,12 +14,12 @@
         <p>Kalkulačka převýšení</p>
     </header>
 
-    <nav>
+    <nav aria-label="Hlavní navigace">
         <a href="index.html">Úvod</a>
         <a href="hory.html">Hory</a>
         <a href="vybaveni.html">Vybavení</a>
         <a href="vystupy.html">Výstupy</a>
-        <a href="kalkulacka.html" class="active">Kalkulačka</a>
+        <a href="kalkulacka.html" class="active" aria-current="page">Kalkulačka</a>
     </nav>
 
     <main>
@@ -27,17 +28,15 @@
 
             <p>Vypočítejte, kolik metrů vám zbývá do hranice 8 000 metrů.</p>
 
-            <form>
-                <p>Aktuální nadmořská výška (m):</p>
+            <form onsubmit="vypocetPrevyseni(); return false;">
+                <label for="aktualniVyska">Aktuální nadmořská výška (m)</label>
 
-                <input type="number" id="aktualniVyska" min="0" max="8000" value="0">
+                <input type="number" id="aktualniVyska" min="0" max="8000" step="any" required>
 
-                <br><br>
-
-                <button type="button" onclick="vypocetPrevyseni()">Vypočítat</button>
+                <button type="submit">Vypočítat</button>
             </form>
 
-            <div id="vysledek">
+            <div id="vysledek" role="status">
                 Výsledek se zobrazí zde.
             </div>
         </section>
@@ -45,8 +44,6 @@
 
     <footer>
         <p>Eight Thousanders | 2026</p>
-
-        <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" target="_blank" style="font-size: 10px; padding: 3px 6px; background-color: #102438; color: white; text-decoration: none; border-radius: 6px;">Podpoř mě</a>
     </footer>
 </body>
 </html>

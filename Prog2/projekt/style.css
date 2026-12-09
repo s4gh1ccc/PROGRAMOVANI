@@ -171,20 +171,31 @@ tr:hover td
     border-radius: 7px;
 }
 
-.hora h3
+.hora-tlacitko
 {
-    margin-bottom: 10px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #edf3f7;
+    color: #17324d;
+    font-weight: bold;
+    overflow: hidden;
 }
 
-.hora img:hover
+.hora-tlacitko img
 {
-    cursor: pointer;
+    display: block;
 }
 
-.hora h3:hover
+.hora-tlacitko span
 {
-    cursor: pointer;
-    color: #547da3;
+    display: block;
+    padding: 12px;
+}
+
+.hora-tlacitko:hover
+{
+    background-color: #dce8f1;
 }
 
 .detail
@@ -237,6 +248,8 @@ input
 input[type="number"]
 {
     width: 250px;
+    max-width: 100%;
+    box-sizing: border-box;
     padding: 12px;
     border: 1px solid #cccccc;
     border-radius: 5px;
@@ -279,4 +292,84 @@ footer
     text-align: center;
     padding: 20px;
     margin-top: 30px;
+}
+
+form label
+{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.tabulka
+{
+    overflow-x: auto;
+}
+
+.tabulka table
+{
+    min-width: 540px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+.tabulka:focus-visible
+{
+    outline: 3px solid #2878b5;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px)
+{
+    header
+    {
+        padding: 24px 12px;
+    }
+
+    header h1
+    {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    nav
+    {
+        padding: 8px;
+    }
+
+    nav a
+    {
+        padding: 9px 10px;
+    }
+
+    main
+    {
+        margin: 12px auto;
+        padding: 10px;
+    }
+
+    section,
+    form
+    {
+        padding: 15px;
+    }
+
+    .uvodni-obrazek
+    {
+        height: 220px;
+    }
+
+    .hora
+    {
+        width: 100%;
+        margin: 8px 0;
+        padding: 0;
+    }
+
+    input[type="number"]
+    {
+        display: block;
+        margin: 0 0 10px;
+    }
 }

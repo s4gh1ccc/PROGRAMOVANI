@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eight Thousanders | Výstupy</title>
     <link rel="stylesheet" href="style.css">
     <script src="heslo.js"></script>
@@ -12,11 +13,11 @@
         <p>Historie horolezectví</p>
     </header>
 
-    <nav>
+    <nav aria-label="Hlavní navigace">
         <a href="index.html">Úvod</a>
         <a href="hory.html">Hory</a>
         <a href="vybaveni.html">Vybavení</a>
-        <a href="vystupy.html" class="active">Výstupy</a>
+        <a href="vystupy.html" class="active" aria-current="page">Výstupy</a>
         <a href="kalkulacka.html">Kalkulačka</a>
     </nav>
 
@@ -24,14 +25,15 @@
         <section>
             <h2>Historie prvních výstupů</h2>
 
+            <div class="tabulka" tabindex="0" role="region" aria-label="První výstupy na osmitisícovky">
             <table>
                 <tr>
                     <th colspan="3">První výstupy na osmitisícovky</th>
                 </tr>
                 <tr>
-                    <th>Hora</th>
-                    <th>Rok</th>
-                    <th>Horolezci</th>
+                    <th scope="col">Hora</th>
+                    <th scope="col">Rok</th>
+                    <th scope="col">Horolezci</th>
                 </tr>
                 <tr>
                     <td>Annapurna I</td>
@@ -143,6 +145,7 @@
                     <td>Čínská expedice</td>
                 </tr>
             </table>
+            </div>
         </section>
 
         <section>
